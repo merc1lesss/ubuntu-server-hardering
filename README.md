@@ -39,18 +39,18 @@ Each hardening stage follows a structured workflow:
 
 ## Documentation & Stages
 
-- [01 — Initial Assessment](docs/01-initial-assessment.md)
-- [02 — System Updates and Package Management](docs/02-updates-and-packages.md)
-- [03 — User and Privilege Management](docs/03-users-and-privileges.md)
-- [04 — SSH Hardening](docs/04-ssh-hardening.md)
-- [05 — Network and Firewall (UFW)](docs/05-firewall-ufw.md)
-- [06 — Kernel and Filesystem Hardening](docs/06-kernel-filesystem-hardening.md)
-- [07 — Service and Attack Surface Reduction](docs/07-service-hardening.md)
-- [08 — Logging, Auditing and Intrusion Prevention](docs/08-logging-and-intrusion-prevention.md)
+- [01 - Initial Assessment](docs/01-initial-assessment.md)
+- [02 - System Updates and Package Management](docs/02-updates-and-packages.md)
+- [03 - User and Privilege Management](docs/03-users-and-privileges.md)
+- [04 - SSH Hardening](docs/04-ssh-hardening.md)
+- [05 - Network and Firewall (UFW)](docs/05-firewall-ufw.md)
+- [06 - Kernel and Filesystem Hardening](docs/06-kernel-filesystem-hardening.md)
+- [07 - Service and Attack Surface Reduction](docs/07-service-hardening.md)
+- [08 - Logging, Auditing and Intrusion Prevention](docs/08-logging-and-intrusion-prevention.md)
 
 ## Status
 
-Baseline hardening (`01`–`08`) and final verification completed; ready for snapshot and further extensions.
+Baseline hardening (`01`-`08`) and final verification completed; ready for snapshot and further extensions.
 
 ---
 
